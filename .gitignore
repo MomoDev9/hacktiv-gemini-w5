@@ -1,0 +1,4 @@
+.env
+*.pub
+h8
+node_modules
